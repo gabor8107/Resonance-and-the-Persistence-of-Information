@@ -1,0 +1,92 @@
+{
+  "catalogue_rows": 4393,
+  "usable_radio": 4257,
+  "unique_radio_names": 4257,
+  "optical": 15,
+  "fast_pool_before_holdout": 331,
+  "young_pool": 197,
+  "heldout_fast": 33,
+  "seed": 20261129,
+  "n_per_case": 100,
+  "input_sha256": {
+    "radio": "3f5cf20fa5e9ebe24ba27352863b04f3c5c3e26ce3110f8ccdf0efc5f392146d",
+    "optical": "23d69e38f30c34f011d09561bd5135c5c9ee572dd12c264ca02b1e2d335bc702"
+  },
+  "cases": {
+    "full": {
+      "n": 100,
+      "accepted": 32,
+      "correct_accepted": 31,
+      "wrong_accepted": 1,
+      "acceptance_95ci": [
+        0.23021991676157702,
+        0.4207668616316226
+      ],
+      "median_optical_error_ly": 1.741846441857903,
+      "position_error_ly_median": 0.22075224528926382,
+      "age_error_year_median": 1.1390230752379011,
+      "velocity_error_kms_median": 26.327007791490807,
+      "scale_error_median": 0.001833643653635919
+    },
+    "erasure": {
+      "n": 100,
+      "accepted": 12,
+      "correct_accepted": 12,
+      "wrong_accepted": 0,
+      "acceptance_95ci": [
+        0.06356890256115931,
+        0.20023568361996882
+      ],
+      "median_optical_error_ly": 122.7574807462819,
+      "position_error_ly_median": 0.44220741085606213,
+      "age_error_year_median": 2.5308587087999115,
+      "velocity_error_kms_median": 34.73728657963478,
+      "scale_error_median": 0.0037993124972288683
+    },
+    "shuffled": {
+      "n": 100,
+      "accepted": 0,
+      "correct_accepted": 0,
+      "wrong_accepted": 0,
+      "acceptance_95ci": [
+        0.0,
+        0.03621669264517641
+      ],
+      "median_optical_error_ly": 1.1417260371496534,
+      "position_error_ly_median": null,
+      "age_error_year_median": null,
+      "velocity_error_kms_median": null,
+      "scale_error_median": null
+    },
+    "heldout": {
+      "n": 100,
+      "accepted": 0,
+      "correct_accepted": 0,
+      "wrong_accepted": 0,
+      "acceptance_95ci": [
+        0.0,
+        0.03621669264517641
+      ],
+      "median_optical_error_ly": 1.6940758422875137,
+      "position_error_ly_median": null,
+      "age_error_year_median": null,
+      "velocity_error_kms_median": null,
+      "scale_error_median": null
+    },
+    "spin_mismatch": {
+      "n": 100,
+      "accepted": 21,
+      "correct_accepted": 21,
+      "wrong_accepted": 0,
+      "acceptance_95ci": [
+        0.1349436957053291,
+        0.30291537935054064
+      ],
+      "median_optical_error_ly": 1.438628587477691,
+      "position_error_ly_median": 0.2221460675809451,
+      "age_error_year_median": 104.87786344028888,
+      "velocity_error_kms_median": 40.11729245555203,
+      "scale_error_median": 0.002963175028410925
+    }
+  }
+}

@@ -1,0 +1,28 @@
+study,evidence_type,outcome,release_scope,location
+Optical identity,archived measured light curves + masks,Kepler 25% retention: 314/850 absolute vs 325/850 combined; earlier uncertainty includes zero,public QC; withheld classifier,resonance_v0.5
+Catalogue reconstruction,synthetic messages from supplied catalogue,31/100 intact and 12/100 erased correctly accepted; median conditional errors 0.221/0.442 ly,code and ledger; original workbooks external,origin_reconstruction
+Waveform localization,synthetic,100/100 pass at +10 and 0 dB; coherent bias passes with incorrect direction,public,atlas
+GW151226,measured strain,145–155 Hz coherence peak 0.03351; conditional p=1; injection flag not clear,public,gw151226
+COVERT,measured noise + injected signals,10/32 background alerts; held,aggregate only,restricted baseline
+polarization_loss_test,measured Q/U + masks,GPM -531 rad/m²; 95% loss: 100% random vs 80% contiguous,public,followups/polarization_loss_test
+FDIP_GLEAM_validation,measured spectrum + masks,8 channels: 100% vs 84.5%; 20-point forecast fails,public,followups/FDIP_GLEAM_validation
+open_set_RM_test,measured profiles + synthetic collision,830/1600 correct real-signal variants; 200/200 wrong forced collisions,aggregate only,restricted follow-up
+multifeature_test,measured profiles + synthetic collision,20% pooled collision error at 24 channels; 0% true GPM recovery,aggregate only,restricted follow-up
+phase_recognition,measured profiles + synthetic collision,true recovery 100% for both at 24 channels; collision error 100%,aggregate only,restricted follow-up
+FRB_morphology,measured FRB,"B9 correlation 0.689 time, 0.828 spectral; not identity validation",public,followups/FRB_morphology
+resolution_audit,measured + paired rebinning,11/15 GPM/GLEAM morphology vs 13/15 majority; FRB class ineligible,public,followups/resolution_audit
+FRB_paired_resolution,measured + paired rebinning,64 µs: 25/40 detected; 8/40 eligible,public,followups/FRB_paired_resolution
+B4_nanosecond_audit,measured + rebinning,same-band rebinning; no established secondary period,public,followups/B4_nanosecond_audit
+known_code_injection,synthetic target + measured noise,307/320 at 1 sigma and 50% erasure; known template/position,aggregate only,restricted follow-up
+unknown_code_test,synthetic target + measured noise,"unknown content, known repetition structure; natural controls accepted",aggregate only,restricted follow-up
+algebraic_relation_test,synthetic target + measured noise,98.4% at 2 sigma complete; fails at 25% erasure,aggregate only,restricted follow-up
+adaptive_relation_test,synthetic target + measured noise,25% random: 7.8% localized vs 3.1% fixed,aggregate only,restricted follow-up
+redundant_network_test,synthetic target + measured noise,53/64 vs 4/64 at 25% random erasure; 8/64 nonlinear stress accepts,aggregate only,restricted follow-up
+real_signal_network_scan,unmodified measured FRB,0/5 event and 2/20 background threshold crossings,aggregate only,restricted follow-up
+multiscale_network_scan,unmodified measured signals,0/18 event and 8/39 comparison threshold crossings,aggregate only,restricted follow-up
+code_independent_structure,measured + surrogate controls,0/18 event and 0/39 comparison flags; model-dependent,aggregate only,restricted follow-up
+B5_frequency_audit,measured + surrogate controls,Full-band tail 0.035; no confirmed shared fine structure,aggregate only,restricted follow-up
+cross_instrument_validation,synthetic target + measured noise,7484/10120 corrected MeerKAT; fixed 90% forecast fails,aggregate only,restricted follow-up
+noise_calibration,synthetic target + measured noise,3347/3400 targets; 148/17000 pooled negatives on held-out same observation,aggregate only,restricted follow-up
+final_scientific_audit,measured + surrogate controls,0/4 event and 0/8 comparison flags; archive integrity check,aggregate only,restricted follow-up
+SGR 1935+2154,literature only,NPZ unavailable; no raw-data ATLAS analysis,reference only,public report

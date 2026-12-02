@@ -1,0 +1,501 @@
+case,trial,accepted,correct_identity,optical_error_ly,position_error_ly,age_error_year,velocity_error_kms,scale_error,reason
+full,0,0,0,3.524221613873835,,,,,no unique candidate
+full,1,0,0,0.3265598946716383,,,,,no unique candidate
+full,2,1,1,0.9408126736889134,0.17284559581933653,6.567717141181731,100.07598974168604,0.0011985549019408737,accepted
+full,3,0,0,13.52776612860763,,,,,no unique candidate
+full,4,0,0,505.1327441156012,,,,,no unique candidate
+full,5,1,1,0.3724076691236831,0.27836935643110555,5.440709214402943,26.203583563808227,0.006115972046627061,accepted
+full,6,0,0,0.3962835691452291,,,,,no unique candidate
+full,7,1,1,1.5857850491854766,0.24611069386312623,0.40032775206725546,33.39893787587903,0.009901303338753165,accepted
+full,8,1,1,0.7668897232996598,0.29897194976379304,1.1380858736666255,16.815936314739595,0.003284147813300331,accepted
+full,9,0,0,2.0036361105249787,,,,,no unique candidate
+full,10,0,0,1.6895861216716055,,,,,no unique candidate
+full,11,1,1,1.4706877167359742,0.4176513452882017,7.843226261404709,21.396096948039027,0.007648331056187674,accepted
+full,12,1,1,0.29820766854262715,0.07190911372082139,2.587517291173583,8.799059730699069,0.004130609654039663,accepted
+full,13,0,0,1.3852529640376592,,,,,no unique candidate
+full,14,0,0,1.7902930553529617,,,,,no unique candidate
+full,15,0,0,17.45866881583056,,,,,no unique candidate
+full,16,0,0,3.4794377635656293,,,,,no unique candidate
+full,17,0,0,11.09031097500772,,,,,no unique candidate
+full,18,0,0,1.7100876616266758,,,,,no unique candidate
+full,19,0,0,2.6573572795947733,,,,,no unique candidate
+full,20,0,0,0.7883433173772808,,,,,no unique candidate
+full,21,0,0,3.2856448971763217,,,,,no unique candidate
+full,22,0,0,1.2504023316195174,,,,,no unique candidate
+full,23,0,0,8.792888773984116,,,,,no unique candidate
+full,24,1,1,0.4116197290639865,0.5371658788618451,7.52529291258503,10.708985993223653,0.008366177271511566,accepted
+full,25,0,0,8.453775686778927,,,,,no unique candidate
+full,26,0,0,0.49590285190034555,,,,,no unique candidate
+full,27,1,1,0.4991621114159463,0.0849934871786006,1.681555838486247,25.82146673769517,0.0008416497384504673,accepted
+full,28,1,1,0.48327939475163534,0.11104659885993881,2.5758074885216615,13.964815190831155,0.0011056057586376067,accepted
+full,29,0,0,0.8612926614550187,,,,,no unique candidate
+full,30,1,1,0.16440037247853853,0.1361509253849632,0.19892937266911304,3.426497234241062,0.009012151487620912,accepted
+full,31,0,0,6.001674730193403,,,,,no unique candidate
+full,32,0,0,0.5805690680555562,,,,,no unique candidate
+full,33,1,1,0.6633356669802078,0.2910288559966298,2.491430517899744,10.527758445406254,1.3603809251083732e-05,accepted
+full,34,1,1,0.4715977546487117,0.2657581580296746,0.17501691140228104,34.24085320946896,0.007631927460750365,accepted
+full,35,0,0,4.161334740214204,,,,,no unique candidate
+full,36,1,1,1.0225057375392423,0.30743624381070206,0.11070417507227148,39.005514499142436,0.003261753948477386,accepted
+full,37,0,0,2.6157839809204226,,,,,no unique candidate
+full,38,0,0,2.993514967567919,,,,,no unique candidate
+full,39,0,0,1.6954653413981229,,,,,no unique candidate
+full,40,0,0,3.3524826525535576,,,,,no unique candidate
+full,41,1,1,2.6883148084040642,0.22075224528926382,0.8381046494329212,17.864078202597526,0.00013225160698548954,accepted
+full,42,0,0,5.258577721581224,,,,,no unique candidate
+full,43,0,0,14.321195516749235,,,,,no unique candidate
+full,44,0,0,5.303672957157317,,,,,no unique candidate
+full,45,0,0,1.0076502082243355,,,,,no unique candidate
+full,46,0,0,13.216773084056495,,,,,no unique candidate
+full,47,0,0,3.495988953047124,,,,,no unique candidate
+full,48,0,0,549.2794605302562,,,,,no unique candidate
+full,49,0,0,4.960586993014514,,,,,no unique candidate
+full,50,0,0,0.9842499604786443,,,,,no unique candidate
+full,51,0,0,0.2526537927712679,,,,,no unique candidate
+full,52,0,0,5.023860223419089,,,,,no unique candidate
+full,53,1,1,0.2580460653463513,0.12278030369540063,0.16049109691357444,16.328404146683006,0.00022975804869584948,accepted
+full,54,1,1,0.39038935316832396,0.12707609645509213,0.13359992622463324,21.324419592618582,0.0029549547946219334,accepted
+full,55,0,0,2.4693871782842747,,,,,no unique candidate
+full,56,1,1,0.5533655747642587,0.22367262167120439,13.109261453121519,30.571385107021566,0.0013600855368407494,accepted
+full,57,1,0,0.9634515984167475,0.36965112007350404,3.8489872114836885,82.30620898428042,0.002777696638918137,accepted
+full,58,0,0,0.42159932854641663,,,,,no unique candidate
+full,59,0,0,1.7736052220891299,,,,,no unique candidate
+full,60,1,1,0.35392883624111143,0.1644722224024239,1.1368664154888393,26.617783657465438,0.0011327395126246032,accepted
+full,61,0,0,7.091731086562309,,,,,no unique candidate
+full,62,0,0,1.6367673853083384,,,,,no unique candidate
+full,63,1,1,0.7932211380331956,0.13587555188043085,0.16951655962009227,6.85527292852663,0.005654703840343167,accepted
+full,64,0,0,123.56131679467117,,,,,no unique candidate
+full,65,1,1,0.542837771934302,0.16275378682726704,3.9189978416760027,26.327007791490807,0.0017076072318982227,accepted
+full,66,1,1,0.18903622633258374,0.21168029107420194,12.668005855861963,31.77025187082247,0.0056944541461403375,accepted
+full,67,0,0,1.952899381161707,,,,,no unique candidate
+full,68,0,0,8.47410892011635,,,,,no unique candidate
+full,69,0,0,2.147071705347608,,,,,no unique candidate
+full,70,0,0,416.6997034488822,,,,,no unique candidate
+full,71,0,0,3.2715790282420687,,,,,no unique candidate
+full,72,0,0,1.8326975853589207,,,,,no unique candidate
+full,73,0,0,167.07235995240066,,,,,no unique candidate
+full,74,1,1,1.866867081429458,0.4933909946132224,0.6187879353021799,49.04484070090043,0.0007017928410071317,accepted
+full,75,1,1,0.35818067787390423,0.10322379989170524,1.406738296956462,48.85655431032323,0.001309497737792542,accepted
+full,76,1,1,0.3562469231619618,0.16746862107716337,0.21211441710909185,27.8685390769707,0.006652684171551515,accepted
+full,77,0,0,0.3207438554343373,,,,,no unique candidate
+full,78,0,0,2.046109021809417,,,,,no unique candidate
+full,79,0,0,2.884555663569384,,,,,no unique candidate
+full,80,1,1,0.6514952862283621,0.9257093012310857,0.6712418482452449,27.07117345939668,0.0064157396206461215,accepted
+full,81,0,0,4.581047241324972,,,,,no unique candidate
+full,82,1,1,1.3602985130044032,0.7338178228628678,2.1518100429036053,30.493740968790068,0.001624410424404532,accepted
+full,83,0,0,2.946396569103161,,,,,no unique candidate
+full,84,0,0,5.688493388602045,,,,,no unique candidate
+full,85,0,0,1.1296221065175824,,,,,no unique candidate
+full,86,0,0,10.54485203368244,,,,,no unique candidate
+full,87,1,1,0.6237690257797245,0.06248182696068552,0.03899180004145819,16.8052733561051,0.0007299943027063716,accepted
+full,88,1,1,0.5789483714409126,0.11649711108922452,4.570357067150837,34.339173805359586,0.001833643653635919,accepted
+full,89,0,0,5.862048313594967,,,,,no unique candidate
+full,90,0,0,0.8595795887775182,,,,,no unique candidate
+full,91,0,0,477.0292622700481,,,,,no unique candidate
+full,92,1,1,0.4720591932722384,0.3727564753836879,1.1390230752379011,9.196556618229554,0.0005726797423795116,accepted
+full,93,1,1,0.7985977804216824,0.43177338604159765,0.3599473230991066,27.83383639818726,0.0001238224447372982,accepted
+full,94,1,1,0.6695643159152682,0.37502115566807276,1.46422545003918,45.58092490132467,0.0030882576923179084,accepted
+full,95,0,0,9.863120735483738,,,,,no unique candidate
+full,96,0,0,12.13145274545732,,,,,no unique candidate
+full,97,0,0,0.37733005617939275,,,,,no unique candidate
+full,98,0,0,406.7067565882835,,,,,no unique candidate
+full,99,0,0,7.197564909502205,,,,,no unique candidate
+erasure,0,0,0,642.1761756643274,,,,,no unique candidate
+erasure,1,0,0,366.293829263738,,,,,no unique candidate
+erasure,2,0,0,167.7527496675232,,,,,no unique candidate
+erasure,3,0,0,294.18991008138147,,,,,no unique candidate
+erasure,4,0,0,135.87782601606162,,,,,no unique candidate
+erasure,5,0,0,407.3229100732714,,,,,no unique candidate
+erasure,6,0,0,52.536525346990395,,,,,no unique candidate
+erasure,7,0,0,419.2081951182512,,,,,no unique candidate
+erasure,8,0,0,392.0439078984252,,,,,no unique candidate
+erasure,9,0,0,579.0319176175184,,,,,no unique candidate
+erasure,10,0,0,7.889694732725822,,,,,no unique candidate
+erasure,11,0,0,547.4187755490058,,,,,no unique candidate
+erasure,12,0,0,10.58269177132118,,,,,no unique candidate
+erasure,13,0,0,11.606957752131766,,,,,no unique candidate
+erasure,14,0,0,81.60344205551293,,,,,no unique candidate
+erasure,15,0,0,286.9806238936748,,,,,no unique candidate
+erasure,16,0,0,2.2079208396789696,,,,,no unique candidate
+erasure,17,0,0,1.2175911253889944,,,,,no unique candidate
+erasure,18,0,0,469.9568214377596,,,,,no unique candidate
+erasure,19,0,0,164.7676880670179,,,,,no unique candidate
+erasure,20,0,0,2.69865167802536,,,,,no unique candidate
+erasure,21,0,0,3.094441349746025,,,,,no unique candidate
+erasure,22,0,0,194.37575155223962,,,,,no unique candidate
+erasure,23,0,0,9.86897164315849,,,,,no unique candidate
+erasure,24,0,0,11.49420425248985,,,,,no unique candidate
+erasure,25,0,0,658.5903113802448,,,,,no unique candidate
+erasure,26,0,0,256.7743012448832,,,,,no unique candidate
+erasure,27,0,0,4.703540089412868,,,,,no unique candidate
+erasure,28,0,0,0.4502263993376731,,,,,no unique candidate
+erasure,29,1,1,0.827821412120903,0.2581736102158846,2.481852444700621,28.716950514431346,0.00452112815277661,accepted
+erasure,30,0,0,117.4520380573428,,,,,no unique candidate
+erasure,31,0,0,234.06376660690844,,,,,no unique candidate
+erasure,32,0,0,3.029430235183445,,,,,no unique candidate
+erasure,33,0,0,1.2332028956720267,,,,,no unique candidate
+erasure,34,0,0,286.6743934480492,,,,,no unique candidate
+erasure,35,1,1,0.6797246325724084,0.4760231690544883,12.025803198898814,44.204573877551894,0.004546892996636798,accepted
+erasure,36,1,1,1.0168542604423148,0.743522069071136,2.579864972899202,40.497558615201335,0.0012609271290191515,accepted
+erasure,37,1,1,1.7539970438950998,0.5949314931185945,6.341410770242305,30.519312940451623,0.007142630665452954,accepted
+erasure,38,0,0,407.2038147757733,,,,,no unique candidate
+erasure,39,0,0,0.05042759404673038,,,,,no unique candidate
+erasure,40,0,0,3.895844647277469,,,,,no unique candidate
+erasure,41,0,0,10.539581272985256,,,,,no unique candidate
+erasure,42,0,0,397.3122780921714,,,,,no unique candidate
+erasure,43,1,1,1.1961797286408282,0.6960285425112699,0.23058394671284077,17.51003460424176,0.00033877447376950975,accepted
+erasure,44,0,0,60.39100602664557,,,,,no unique candidate
+erasure,45,0,0,5.715981235041251,,,,,no unique candidate
+erasure,46,0,0,462.5898033690422,,,,,no unique candidate
+erasure,47,1,1,0.9426218553776398,0.1496264596014791,3.1263803600562596,178.7728876197571,0.00046531230016300107,accepted
+erasure,48,1,1,0.48589732251120926,0.1066872479929517,0.00948424542821158,38.95526021881793,0.007430735175910197,accepted
+erasure,49,0,0,467.3293128713949,,,,,no unique candidate
+erasure,50,0,0,359.8030514234671,,,,,no unique candidate
+erasure,51,0,0,2.2493642222529533,,,,,no unique candidate
+erasure,52,0,0,6.597621853033318,,,,,no unique candidate
+erasure,53,0,0,173.51326265455805,,,,,no unique candidate
+erasure,54,0,0,120.3858733464746,,,,,no unique candidate
+erasure,55,0,0,373.0814801326866,,,,,no unique candidate
+erasure,56,1,1,0.21168280285323202,0.12059375366894247,0.05436339373056853,44.20788144988087,0.002017322215819073,accepted
+erasure,57,0,0,2.541066770451982,,,,,no unique candidate
+erasure,58,0,0,514.636686703486,,,,,no unique candidate
+erasure,59,0,0,431.11589191096493,,,,,no unique candidate
+erasure,60,1,1,1.0783717395323402,0.43631681590443877,3.441165551697736,53.058236068190716,0.007725468511354805,accepted
+erasure,61,0,0,488.90999077449106,,,,,no unique candidate
+erasure,62,0,0,399.5398541820813,,,,,no unique candidate
+erasure,63,1,1,0.7968787929795994,0.4480980058076855,3.0067033587432093,29.818926160138698,0.0030774968416811266,accepted
+erasure,64,0,0,0.40878852964148343,,,,,no unique candidate
+erasure,65,0,0,5.61049809971796,,,,,no unique candidate
+erasure,66,0,0,361.63066480773176,,,,,no unique candidate
+erasure,67,0,0,438.2448169446128,,,,,no unique candidate
+erasure,68,0,0,2.098704111937819,,,,,no unique candidate
+erasure,69,0,0,30.553558176800216,,,,,no unique candidate
+erasure,70,0,0,1.7651173674822536,,,,,no unique candidate
+erasure,71,0,0,369.29620659990377,,,,,no unique candidate
+erasure,72,0,0,415.1254660596,,,,,no unique candidate
+erasure,73,0,0,160.31150374887338,,,,,no unique candidate
+erasure,74,0,0,6.949680097814202,,,,,no unique candidate
+erasure,75,0,0,313.9764576624456,,,,,no unique candidate
+erasure,76,0,0,397.75487151954337,,,,,no unique candidate
+erasure,77,0,0,1.7546527247122359,,,,,no unique candidate
+erasure,78,0,0,301.012637585114,,,,,no unique candidate
+erasure,79,1,1,0.5898684982264668,0.4293470733358756,0.8397527821045969,20.870848334684045,0.000295739863000577,accepted
+erasure,80,0,0,125.1290881460892,,,,,no unique candidate
+erasure,81,0,0,417.170013569153,,,,,no unique candidate
+erasure,82,0,0,495.710383682034,,,,,no unique candidate
+erasure,83,0,0,384.19624980042977,,,,,no unique candidate
+erasure,84,0,0,181.20527941237066,,,,,no unique candidate
+erasure,85,0,0,4.277745639757888,,,,,no unique candidate
+erasure,86,0,0,547.8455310002581,,,,,no unique candidate
+erasure,87,0,0,181.30042320421958,,,,,no unique candidate
+erasure,88,0,0,407.15077995031004,,,,,no unique candidate
+erasure,89,0,0,108.36323077238144,,,,,no unique candidate
+erasure,90,0,0,453.0170285583252,,,,,no unique candidate
+erasure,91,0,0,0.46580552152745675,,,,,no unique candidate
+erasure,92,0,0,28.402677816861836,,,,,no unique candidate
+erasure,93,0,0,5.539763369837801,,,,,no unique candidate
+erasure,94,0,0,1.7173987668095965,,,,,no unique candidate
+erasure,95,0,0,141.54310145691272,,,,,no unique candidate
+erasure,96,1,1,0.5563392828584723,0.45206066738731465,0.41980368733106843,15.138893826041395,0.007540541583081373,accepted
+erasure,97,0,0,201.14440115301093,,,,,no unique candidate
+erasure,98,0,0,444.3323721049032,,,,,no unique candidate
+erasure,99,0,0,210.32515931714258,,,,,no unique candidate
+shuffled,0,0,0,2.20789256844128,,,,,no unique candidate
+shuffled,1,0,0,0.9171946012388383,,,,,no unique candidate
+shuffled,2,0,0,0.833810802575772,,,,,no unique candidate
+shuffled,3,0,0,361.3858904818122,,,,,no unique candidate
+shuffled,4,0,0,1.5016365686465991,,,,,no unique candidate
+shuffled,5,0,0,2.099398422893256,,,,,no unique candidate
+shuffled,6,0,0,0.5221570911946293,,,,,no unique candidate
+shuffled,7,0,0,0.938435978848554,,,,,no unique candidate
+shuffled,8,0,0,468.21466012848566,,,,,no unique candidate
+shuffled,9,0,0,0.36788737824812534,,,,,no unique candidate
+shuffled,10,0,0,0.4914653018973584,,,,,no unique candidate
+shuffled,11,0,0,0.2125181467193881,,,,,no unique candidate
+shuffled,12,0,0,4.709632341512047,,,,,no unique candidate
+shuffled,13,0,0,2.4655558077740682,,,,,no unique candidate
+shuffled,14,0,0,3.1192667946880306,,,,,no unique candidate
+shuffled,15,0,0,7.091356691727288,,,,,no unique candidate
+shuffled,16,0,0,0.3556594402568855,,,,,no unique candidate
+shuffled,17,0,0,5.055330507627524,,,,,no unique candidate
+shuffled,18,0,0,0.9245777337273579,,,,,no unique candidate
+shuffled,19,0,0,0.549951162982053,,,,,no unique candidate
+shuffled,20,0,0,1.203820157415762,,,,,no unique candidate
+shuffled,21,0,0,1.79305992345013,,,,,no unique candidate
+shuffled,22,0,0,6.497707047568358,,,,,no unique candidate
+shuffled,23,0,0,2.1474415401730362,,,,,no unique candidate
+shuffled,24,0,0,0.48307743981516266,,,,,no unique candidate
+shuffled,25,0,0,0.6694385629630256,,,,,no unique candidate
+shuffled,26,0,0,0.7016793632491481,,,,,no unique candidate
+shuffled,27,0,0,10.067643802713823,,,,,no unique candidate
+shuffled,28,0,0,0.9352861493529842,,,,,no unique candidate
+shuffled,29,0,0,1.2961762014346903,,,,,no unique candidate
+shuffled,30,0,0,0.583539759761306,,,,,no unique candidate
+shuffled,31,0,0,0.7907596090037667,,,,,no unique candidate
+shuffled,32,0,0,0.678317183969472,,,,,no unique candidate
+shuffled,33,0,0,1.0524069633387254,,,,,no unique candidate
+shuffled,34,0,0,1.2228389851820223,,,,,no unique candidate
+shuffled,35,0,0,6.564806933736512,,,,,no unique candidate
+shuffled,36,0,0,5.665054808756004,,,,,no unique candidate
+shuffled,37,0,0,0.606220811944101,,,,,no unique candidate
+shuffled,38,0,0,5.4760702133854595,,,,,no unique candidate
+shuffled,39,0,0,1.7538501246314468,,,,,no unique candidate
+shuffled,40,0,0,0.896597237093425,,,,,no unique candidate
+shuffled,41,0,0,0.2910419586385331,,,,,no unique candidate
+shuffled,42,0,0,4.959042231005676,,,,,no unique candidate
+shuffled,43,0,0,0.44329823057942813,,,,,no unique candidate
+shuffled,44,0,0,0.8790148535803042,,,,,no unique candidate
+shuffled,45,0,0,0.8338597863186148,,,,,no unique candidate
+shuffled,46,0,0,1.3104810119409236,,,,,no unique candidate
+shuffled,47,0,0,6.115242510007856,,,,,no unique candidate
+shuffled,48,0,0,1.6445303218847347,,,,,no unique candidate
+shuffled,49,0,0,3.311172554872476,,,,,no unique candidate
+shuffled,50,0,0,12.809614934181209,,,,,no unique candidate
+shuffled,51,0,0,0.775199025843094,,,,,no unique candidate
+shuffled,52,0,0,0.8690620997366837,,,,,no unique candidate
+shuffled,53,0,0,1.2270792152965926,,,,,no unique candidate
+shuffled,54,0,0,1.2903212135892976,,,,,no unique candidate
+shuffled,55,0,0,3.213964692387789,,,,,no unique candidate
+shuffled,56,0,0,410.50815723190846,,,,,no unique candidate
+shuffled,57,0,0,1.5701621520338918,,,,,no unique candidate
+shuffled,58,0,0,0.7136614387012855,,,,,no unique candidate
+shuffled,59,0,0,3.5801911511675106,,,,,no unique candidate
+shuffled,60,0,0,0.9216987955764148,,,,,no unique candidate
+shuffled,61,0,0,0.42289756841512005,,,,,no unique candidate
+shuffled,62,0,0,1.0796319168835447,,,,,no unique candidate
+shuffled,63,0,0,0.26813712745169244,,,,,no unique candidate
+shuffled,64,0,0,1.841222500137352,,,,,no unique candidate
+shuffled,65,0,0,1.0293145615326438,,,,,no unique candidate
+shuffled,66,0,0,0.4696352241566105,,,,,no unique candidate
+shuffled,67,0,0,0.6971065275753929,,,,,no unique candidate
+shuffled,68,0,0,5.578743452407355,,,,,no unique candidate
+shuffled,69,0,0,2.3791949463259865,,,,,no unique candidate
+shuffled,70,0,0,4.747834579359012,,,,,no unique candidate
+shuffled,71,0,0,6.876880130117156,,,,,no unique candidate
+shuffled,72,0,0,5.334035461020973,,,,,no unique candidate
+shuffled,73,0,0,269.3736533183417,,,,,no unique candidate
+shuffled,74,0,0,0.4053604928261227,,,,,no unique candidate
+shuffled,75,0,0,6.212589194843637,,,,,no unique candidate
+shuffled,76,0,0,1.980298986233723,,,,,no unique candidate
+shuffled,77,0,0,0.5391013237255288,,,,,no unique candidate
+shuffled,78,0,0,0.4424867435302297,,,,,no unique candidate
+shuffled,79,0,0,0.7548211501688533,,,,,no unique candidate
+shuffled,80,0,0,1.062548464609734,,,,,no unique candidate
+shuffled,81,0,0,0.6567525388057169,,,,,no unique candidate
+shuffled,82,0,0,0.5581796178124104,,,,,no unique candidate
+shuffled,83,0,0,1.4992646966941259,,,,,no unique candidate
+shuffled,84,0,0,469.07279602155796,,,,,no unique candidate
+shuffled,85,0,0,3.4327429504281466,,,,,no unique candidate
+shuffled,86,0,0,0.5796150670886556,,,,,no unique candidate
+shuffled,87,0,0,2.7549408817925563,,,,,no unique candidate
+shuffled,88,0,0,5.4058742639616115,,,,,no unique candidate
+shuffled,89,0,0,0.2636893265726726,,,,,no unique candidate
+shuffled,90,0,0,0.4391402843466783,,,,,no unique candidate
+shuffled,91,0,0,5.5597506701601205,,,,,no unique candidate
+shuffled,92,0,0,0.34291697240398317,,,,,no unique candidate
+shuffled,93,0,0,1.9154552556483087,,,,,no unique candidate
+shuffled,94,0,0,0.8693689869023706,,,,,no unique candidate
+shuffled,95,0,0,0.9524771377214362,,,,,no unique candidate
+shuffled,96,0,0,1.9225394137819847,,,,,no unique candidate
+shuffled,97,0,0,0.9457467477455759,,,,,no unique candidate
+shuffled,98,0,0,0.23524080301225544,,,,,no unique candidate
+shuffled,99,0,0,0.8246275492672966,,,,,no unique candidate
+heldout,0,0,0,5.283532330576247,,,,,no unique candidate
+heldout,1,0,0,0.8280318067985039,,,,,no unique candidate
+heldout,2,0,0,1.7110925651377875,,,,,no unique candidate
+heldout,3,0,0,1.0665309417187931,,,,,no unique candidate
+heldout,4,0,0,4.712473752901404,,,,,no unique candidate
+heldout,5,0,0,1.3905383300624736,,,,,no unique candidate
+heldout,6,0,0,319.3413614012013,,,,,no unique candidate
+heldout,7,0,0,2.132821804477991,,,,,no unique candidate
+heldout,8,0,0,0.47649118641527183,,,,,no unique candidate
+heldout,9,0,0,1.1448265375281994,,,,,no unique candidate
+heldout,10,0,0,1.5357541449477436,,,,,no unique candidate
+heldout,11,0,0,0.30694870430162213,,,,,no unique candidate
+heldout,12,0,0,9.73848072970021,,,,,no unique candidate
+heldout,13,0,0,6.884592340186602,,,,,no unique candidate
+heldout,14,0,0,0.5960395079629386,,,,,no unique candidate
+heldout,15,0,0,0.5073155895256075,,,,,no unique candidate
+heldout,16,0,0,2.371107184627058,,,,,no unique candidate
+heldout,17,0,0,0.8362510647840647,,,,,no unique candidate
+heldout,18,0,0,1.0652546408392578,,,,,no unique candidate
+heldout,19,0,0,1.6770591194372402,,,,,no unique candidate
+heldout,20,0,0,0.6533764425416125,,,,,no unique candidate
+heldout,21,0,0,4.3686173597533875,,,,,no unique candidate
+heldout,22,0,0,0.40896808738714957,,,,,no unique candidate
+heldout,23,0,0,0.24033274340815727,,,,,no unique candidate
+heldout,24,0,0,0.4852094257400099,,,,,no unique candidate
+heldout,25,0,0,2.315204692377924,,,,,no unique candidate
+heldout,26,0,0,0.8606573238842475,,,,,no unique candidate
+heldout,27,0,0,4.664281399438759,,,,,no unique candidate
+heldout,28,0,0,1.4597859725734572,,,,,no unique candidate
+heldout,29,0,0,0.6481555733472065,,,,,no unique candidate
+heldout,30,0,0,1.8400827922516088,,,,,no unique candidate
+heldout,31,0,0,311.50967632111383,,,,,no unique candidate
+heldout,32,0,0,0.17466405627042086,,,,,no unique candidate
+heldout,33,0,0,5.212934550481835,,,,,no unique candidate
+heldout,34,0,0,1.9832045710058201,,,,,no unique candidate
+heldout,35,0,0,1.7180755846733042,,,,,no unique candidate
+heldout,36,0,0,10.853487525076613,,,,,no unique candidate
+heldout,37,0,0,1.591959975241616,,,,,no unique candidate
+heldout,38,0,0,8.80071725264364,,,,,no unique candidate
+heldout,39,0,0,0.6410576551153663,,,,,no unique candidate
+heldout,40,0,0,0.3435622425062201,,,,,no unique candidate
+heldout,41,0,0,385.1908594701661,,,,,no unique candidate
+heldout,42,0,0,1.459072891786694,,,,,no unique candidate
+heldout,43,0,0,0.7886971893772791,,,,,no unique candidate
+heldout,44,0,0,1.3256657426533138,,,,,no unique candidate
+heldout,45,0,0,0.5628376309892874,,,,,no unique candidate
+heldout,46,0,0,5.839002237306237,,,,,no unique candidate
+heldout,47,0,0,1.158949302197164,,,,,no unique candidate
+heldout,48,0,0,0.5126075074992694,,,,,no unique candidate
+heldout,49,0,0,1.9133095857312696,,,,,no unique candidate
+heldout,50,0,0,4.841964132469319,,,,,no unique candidate
+heldout,51,0,0,7.875107744683518,,,,,no unique candidate
+heldout,52,0,0,2.747475614566283,,,,,no unique candidate
+heldout,53,0,0,0.9675591393312576,,,,,no unique candidate
+heldout,54,0,0,0.7537178864509062,,,,,no unique candidate
+heldout,55,0,0,1.80215887820558,,,,,no unique candidate
+heldout,56,0,0,413.18958156120596,,,,,no unique candidate
+heldout,57,0,0,1.6147676930522044,,,,,no unique candidate
+heldout,58,0,0,1.762033102253195,,,,,no unique candidate
+heldout,59,0,0,2.6210319680926704,,,,,no unique candidate
+heldout,60,0,0,0.3454659530486512,,,,,no unique candidate
+heldout,61,0,0,6.080929900212145,,,,,no unique candidate
+heldout,62,0,0,5.327583934544162,,,,,no unique candidate
+heldout,63,0,0,9.944248445331644,,,,,no unique candidate
+heldout,64,0,0,6.294303826545679,,,,,no unique candidate
+heldout,65,0,0,0.8178470697090524,,,,,no unique candidate
+heldout,66,0,0,2.930100695583111,,,,,no unique candidate
+heldout,67,0,0,235.59022741562745,,,,,no unique candidate
+heldout,68,0,0,0.36137539949969205,,,,,no unique candidate
+heldout,69,0,0,0.6533790253148102,,,,,no unique candidate
+heldout,70,0,0,0.47844310660927786,,,,,no unique candidate
+heldout,71,0,0,0.61577861144489,,,,,no unique candidate
+heldout,72,0,0,1.5402043382378257,,,,,no unique candidate
+heldout,73,0,0,2.7108976688819055,,,,,no unique candidate
+heldout,74,0,0,0.7001483436460146,,,,,no unique candidate
+heldout,75,0,0,5.966667037763346,,,,,no unique candidate
+heldout,76,0,0,1.259483424667669,,,,,no unique candidate
+heldout,77,0,0,2.196660168146848,,,,,no unique candidate
+heldout,78,0,0,0.5300305501968042,,,,,no unique candidate
+heldout,79,0,0,4.695446914594386,,,,,no unique candidate
+heldout,80,0,0,1.2118930543068185,,,,,no unique candidate
+heldout,81,0,0,12.666668252963689,,,,,no unique candidate
+heldout,82,0,0,6.040594727209355,,,,,no unique candidate
+heldout,83,0,0,5.178298286156673,,,,,no unique candidate
+heldout,84,0,0,7.230400083289813,,,,,no unique candidate
+heldout,85,0,0,1.5090053420783738,,,,,no unique candidate
+heldout,86,0,0,1.3234696632222147,,,,,no unique candidate
+heldout,87,0,0,2.2022420187672096,,,,,no unique candidate
+heldout,88,0,0,1.2228702202742654,,,,,no unique candidate
+heldout,89,0,0,1.3755386339731184,,,,,no unique candidate
+heldout,90,0,0,2.24369032712032,,,,,no unique candidate
+heldout,91,0,0,692.4788155673751,,,,,no unique candidate
+heldout,92,0,0,12.796417446236429,,,,,no unique candidate
+heldout,93,0,0,2.3719923725697263,,,,,no unique candidate
+heldout,94,0,0,1.8424900662386496,,,,,no unique candidate
+heldout,95,0,0,0.7261765698721915,,,,,no unique candidate
+heldout,96,0,0,427.4009192063555,,,,,no unique candidate
+heldout,97,0,0,0.43841129569545373,,,,,no unique candidate
+heldout,98,0,0,5.8974595688463465,,,,,no unique candidate
+heldout,99,0,0,1.2195630528158954,,,,,no unique candidate
+spin_mismatch,0,0,0,0.43463811521784806,,,,,no unique candidate
+spin_mismatch,1,0,0,476.72652246227267,,,,,no unique candidate
+spin_mismatch,2,0,1,0.6071494125981504,,,,,physical residual gate
+spin_mismatch,3,0,0,5.3356728965787275,,,,,no unique candidate
+spin_mismatch,4,0,1,1.0343123884654153,,,,,physical residual gate
+spin_mismatch,5,0,0,0.43879452174352873,,,,,no unique candidate
+spin_mismatch,6,0,0,1.4356445043016453,,,,,no unique candidate
+spin_mismatch,7,0,0,1.3892740083088984,,,,,no unique candidate
+spin_mismatch,8,0,0,1.3669483554865314,,,,,no unique candidate
+spin_mismatch,9,1,1,0.45202067365641496,0.17869110826411558,111.41068476910635,24.38163623184084,0.0016530270296055694,accepted
+spin_mismatch,10,1,1,0.7215226329423966,0.14996909701270025,110.25313334320083,32.70083547505737,0.006890999780859275,accepted
+spin_mismatch,11,0,0,1.632959291025785,,,,,no unique candidate
+spin_mismatch,12,0,1,0.1999214011520495,,,,,physical residual gate
+spin_mismatch,13,0,0,1.1417996715012881,,,,,no unique candidate
+spin_mismatch,14,0,0,0.6871498639797687,,,,,no unique candidate
+spin_mismatch,15,0,0,1.8035652456155071,,,,,no unique candidate
+spin_mismatch,16,0,0,1.6221758390188934,,,,,no unique candidate
+spin_mismatch,17,1,1,0.6052039915431253,0.13572634323867477,97.94783547897083,75.01589528157555,0.0031372791992210214,accepted
+spin_mismatch,18,0,1,2.135417490590357,,,,,physical residual gate
+spin_mismatch,19,0,0,1.3169684788206966,,,,,no unique candidate
+spin_mismatch,20,0,1,0.7568949955113659,,,,,physical residual gate
+spin_mismatch,21,0,0,3.0084125762355636,,,,,no unique candidate
+spin_mismatch,22,0,0,1.7599120983320744,,,,,no unique candidate
+spin_mismatch,23,1,1,0.47296784532947467,0.4869735500877266,36.55022840460515,18.82380268196281,0.00306211821620761,accepted
+spin_mismatch,24,0,0,232.2038036380435,,,,,no unique candidate
+spin_mismatch,25,0,0,4.747374147967132,,,,,no unique candidate
+spin_mismatch,26,0,0,2.146967213777492,,,,,no unique candidate
+spin_mismatch,27,0,0,1.3983198085090567,,,,,no unique candidate
+spin_mismatch,28,0,0,0.9464345360991004,,,,,no unique candidate
+spin_mismatch,29,0,0,1.4416126706537367,,,,,no unique candidate
+spin_mismatch,30,1,1,0.9357765752796192,0.2221460675809451,130.68293856726518,13.46269075753952,0.002456797989683457,accepted
+spin_mismatch,31,1,1,0.3497759685812118,0.23846320667325477,82.91124156901583,67.69595194765601,0.0006800644089135499,accepted
+spin_mismatch,32,1,1,0.295291331263485,0.09111522035632649,50.08978680860207,148.715381045646,0.005831890878974733,accepted
+spin_mismatch,33,1,1,0.23061292005801712,0.07105557144443994,106.40510818909286,38.99142391712286,0.0006918331179435189,accepted
+spin_mismatch,34,0,0,16.253298352050365,,,,,no unique candidate
+spin_mismatch,35,0,0,0.7405281263577529,,,,,no unique candidate
+spin_mismatch,36,0,0,4.185406468094427,,,,,no unique candidate
+spin_mismatch,37,0,0,6.018615396596219,,,,,no unique candidate
+spin_mismatch,38,0,0,3.6282047405005486,,,,,no unique candidate
+spin_mismatch,39,0,0,8.087158920240782,,,,,no unique candidate
+spin_mismatch,40,0,0,3.1174409676642627,,,,,no unique candidate
+spin_mismatch,41,0,0,3.7214693402329133,,,,,no unique candidate
+spin_mismatch,42,0,0,1.871295661584445,,,,,no unique candidate
+spin_mismatch,43,0,0,8.10430985858576,,,,,no unique candidate
+spin_mismatch,44,1,1,2.3970900935234876,0.37551985085872547,123.7981981062859,32.38107185499215,0.0012684128402546957,accepted
+spin_mismatch,45,1,1,0.832655949792783,0.25298258633336085,133.2132627051617,68.22578739529219,0.004522197098711267,accepted
+spin_mismatch,46,1,1,0.26847136382832937,0.05749155550491398,112.53001901201247,111.54163685144424,0.0031180450215688715,accepted
+spin_mismatch,47,0,0,2.0498354972342425,,,,,no unique candidate
+spin_mismatch,48,0,0,1.5353677286716743,,,,,no unique candidate
+spin_mismatch,49,1,1,0.3799442173132683,0.8632426201442037,107.17784555353023,107.65160791091188,0.00276857867831537,accepted
+spin_mismatch,50,0,0,474.4377741452885,,,,,no unique candidate
+spin_mismatch,51,0,0,1.323658173841343,,,,,no unique candidate
+spin_mismatch,52,1,1,0.24845513161258087,0.29560541799701984,69.10791307450029,31.39549177813749,0.006569440853986475,accepted
+spin_mismatch,53,0,0,0.8762236518705518,,,,,no unique candidate
+spin_mismatch,54,0,0,7.4687946207384455,,,,,no unique candidate
+spin_mismatch,55,0,0,0.8811320757496934,,,,,no unique candidate
+spin_mismatch,56,0,0,453.47107647452236,,,,,no unique candidate
+spin_mismatch,57,0,0,16.126058647518384,,,,,no unique candidate
+spin_mismatch,58,1,1,0.8777656303441438,0.38852689112479183,80.45485401873157,33.311540041940795,0.0041988188186590225,accepted
+spin_mismatch,59,1,1,0.9761010753814572,0.2883346832537687,54.52811434425371,38.38012460743955,0.0015150778490073957,accepted
+spin_mismatch,60,0,0,1.926684757587718,,,,,no unique candidate
+spin_mismatch,61,0,0,1.3362985112935788,,,,,no unique candidate
+spin_mismatch,62,0,0,1.0455195035095024,,,,,no unique candidate
+spin_mismatch,63,0,0,4.527098668881322,,,,,no unique candidate
+spin_mismatch,64,1,1,0.6505154998154974,0.25479296270959806,113.41284099928885,40.11729245555203,0.0013981385133070567,accepted
+spin_mismatch,65,0,0,4.146236575225099,,,,,no unique candidate
+spin_mismatch,66,0,0,0.24032984246237016,,,,,no unique candidate
+spin_mismatch,67,0,0,3.8377401921171517,,,,,no unique candidate
+spin_mismatch,68,0,0,493.85118657047565,,,,,no unique candidate
+spin_mismatch,69,1,1,0.4901880742416398,0.23240173732900696,79.32437815070944,22.66638786410088,0.0009120680821064209,accepted
+spin_mismatch,70,0,0,2.9976508202167205,,,,,no unique candidate
+spin_mismatch,71,0,0,0.9268198329863379,,,,,no unique candidate
+spin_mismatch,72,0,0,1.8226088488452596,,,,,no unique candidate
+spin_mismatch,73,0,0,553.9436073354218,,,,,no unique candidate
+spin_mismatch,74,1,1,0.4839138402596468,0.13623408950708807,116.27069152606185,94.19439974592184,0.006451563045772435,accepted
+spin_mismatch,75,1,1,0.31055340866053677,0.10177971818850262,78.97557262502818,80.50801807163553,0.002963175028410925,accepted
+spin_mismatch,76,0,0,3.0732471533755734,,,,,no unique candidate
+spin_mismatch,77,1,1,0.6359952783347753,0.027321544583040522,79.20801548995252,56.518341818597214,0.0033541971247537106,accepted
+spin_mismatch,78,0,0,2.0442806872901174,,,,,no unique candidate
+spin_mismatch,79,0,1,1.9591453864579507,,,,,physical residual gate
+spin_mismatch,80,0,0,2.2834490255439364,,,,,no unique candidate
+spin_mismatch,81,0,0,1.8777593282221066,,,,,no unique candidate
+spin_mismatch,82,0,0,363.36053879075394,,,,,no unique candidate
+spin_mismatch,83,0,0,0.4348158691934964,,,,,no unique candidate
+spin_mismatch,84,0,0,5.18419188105434,,,,,no unique candidate
+spin_mismatch,85,0,0,3.22708517594597,,,,,no unique candidate
+spin_mismatch,86,0,0,0.6247044207468161,,,,,no unique candidate
+spin_mismatch,87,0,0,12.175076428079647,,,,,no unique candidate
+spin_mismatch,88,0,0,2.034307441119691,,,,,no unique candidate
+spin_mismatch,89,0,0,1.0351796187332098,,,,,no unique candidate
+spin_mismatch,90,0,0,2.507537146177454,,,,,no unique candidate
+spin_mismatch,91,0,0,1.343886762575622,,,,,no unique candidate
+spin_mismatch,92,0,0,1.1576872854584956,,,,,no unique candidate
+spin_mismatch,93,0,0,1.1040037968913397,,,,,physical residual gate
+spin_mismatch,94,0,0,1.1112751799780036,,,,,no unique candidate
+spin_mismatch,95,0,0,2.102179259689199,,,,,no unique candidate
+spin_mismatch,96,1,1,0.7548921554202932,0.07796769124760952,104.87786344028888,44.85218800024949,0.0006726899125728547,accepted
+spin_mismatch,97,0,0,0.9847005229187856,,,,,no unique candidate
+spin_mismatch,98,0,0,3.5591118540078326,,,,,no unique candidate
+spin_mismatch,99,0,0,2.147306487136457,,,,,no unique candidate
