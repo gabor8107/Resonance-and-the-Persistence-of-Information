@@ -1,0 +1,436 @@
+{
+  "metadata": [
+    {
+      "file": "H-H1_LOSC_4_V2-1135136228-4096.hdf5",
+      "sha256": "56d816b8463a24c9058464ef22a733d85df35ec39714d101a39ead6f78e40919",
+      "fs": 4096,
+      "samples": 16777216,
+      "gps": 1135136228,
+      "utc": "2015-12-26T03:36:51",
+      "dq_false_seconds": {
+        "DATA": 0,
+        "CBC_CAT1": 0,
+        "CBC_CAT2": 0,
+        "CBC_CAT3": 0,
+        "BURST_CAT1": 0,
+        "BURST_CAT2": 0,
+        "BURST_CAT3": 0
+      },
+      "inj_false_seconds": {
+        "NO_CBC_HW_INJ": 0,
+        "NO_BURST_HW_INJ": 0,
+        "NO_DETCHAR_HW_INJ": 0,
+        "NO_CW_HW_INJ": 4096,
+        "NO_STOCH_HW_INJ": 0
+      }
+    },
+    {
+      "file": "L-L1_LOSC_4_V2-1135136228-4096.hdf5",
+      "sha256": "795187c90198c28354d8e83cde0e53f85aa25b481ffe5a08852a8d5cdf2678a9",
+      "fs": 4096,
+      "samples": 16777216,
+      "gps": 1135136228,
+      "utc": "2015-12-26T03:36:51",
+      "dq_false_seconds": {
+        "DATA": 0,
+        "CBC_CAT1": 0,
+        "CBC_CAT2": 0,
+        "CBC_CAT3": 0,
+        "BURST_CAT1": 0,
+        "BURST_CAT2": 0,
+        "BURST_CAT3": 476
+      },
+      "inj_false_seconds": {
+        "NO_CBC_HW_INJ": 0,
+        "NO_BURST_HW_INJ": 0,
+        "NO_DETCHAR_HW_INJ": 0,
+        "NO_CW_HW_INJ": 4096,
+        "NO_STOCH_HW_INJ": 0
+      }
+    },
+    {
+      "file": "H-H1_LOSC_16_V2-1135136228-4096.hdf5",
+      "sha256": "9147b913fe223a695d74b4b8b40f658187e3370de727783694fe55df2a502468",
+      "fs": 16384,
+      "samples": 67108864,
+      "gps": 1135136228,
+      "utc": "2015-12-26T03:36:51",
+      "dq_false_seconds": {
+        "DATA": 0,
+        "CBC_CAT1": 0,
+        "CBC_CAT2": 0,
+        "CBC_CAT3": 0,
+        "BURST_CAT1": 0,
+        "BURST_CAT2": 0,
+        "BURST_CAT3": 0
+      },
+      "inj_false_seconds": {
+        "NO_CBC_HW_INJ": 0,
+        "NO_BURST_HW_INJ": 0,
+        "NO_DETCHAR_HW_INJ": 0,
+        "NO_CW_HW_INJ": 4096,
+        "NO_STOCH_HW_INJ": 0
+      }
+    },
+    {
+      "file": "L-L1_LOSC_16_V2-1135136228-4096.hdf5",
+      "sha256": "f2d87cf8f16f0b4be87da61bf1e64db855f5818b4df46bc4705a1d9ff35612aa",
+      "fs": 16384,
+      "samples": 67108864,
+      "gps": 1135136228,
+      "utc": "2015-12-26T03:36:51",
+      "dq_false_seconds": {
+        "DATA": 0,
+        "CBC_CAT1": 0,
+        "CBC_CAT2": 0,
+        "CBC_CAT3": 0,
+        "BURST_CAT1": 0,
+        "BURST_CAT2": 0,
+        "BURST_CAT3": 476
+      },
+      "inj_false_seconds": {
+        "NO_CBC_HW_INJ": 0,
+        "NO_BURST_HW_INJ": 0,
+        "NO_DETCHAR_HW_INJ": 0,
+        "NO_CW_HW_INJ": 4096,
+        "NO_STOCH_HW_INJ": 0
+      }
+    }
+  ],
+  "interval_gps": [
+    1135136228,
+    1135140324
+  ],
+  "event_exclusion_relative_s": [
+    112,
+    134
+  ],
+  "results": [
+    {
+      "window_s": 16,
+      "resolution_hz": 0.0625,
+      "segments": 254,
+      "seconds_analyzed": 4064,
+      "rates": {
+        "4096": {
+          "lower": {
+            "max_coherence": 0.016052615029090597,
+            "frequency_hz": 126.0625
+          },
+          "target": {
+            "max_coherence": 0.023705496975615713,
+            "frequency_hz": 146.1875
+          },
+          "upper": {
+            "max_coherence": 0.026905726070286958,
+            "frequency_hz": 177.375
+          },
+          "H1": {
+            "local_peak_hz": 147.6875,
+            "local_peak_psd_over_nearby_median": 0.9657757506580787,
+            "coherence_at_local_peak": 0.0032625583428011065,
+            "target_max_psd_hz": 147.3125,
+            "target_max_psd_over_target_median": 1.1740410420040572,
+            "target_median_psd_over_control_median": 1.0212400610758219
+          },
+          "L1": {
+            "local_peak_hz": 147.8125,
+            "local_peak_psd_over_nearby_median": 1.6946330357335408,
+            "coherence_at_local_peak": 0.004412997231134513,
+            "target_max_psd_hz": 147.8125,
+            "target_max_psd_over_target_median": 1.7386433757124093,
+            "target_median_psd_over_control_median": 0.9732700176886643
+          },
+          "nearest_147_8": {
+            "frequency_hz": 147.8125,
+            "coherence": 0.004412997231134513,
+            "H1_asd": 7.53891848111046e-24,
+            "L1_asd": 1.0905943483899716e-23
+          }
+        },
+        "16384": {
+          "lower": {
+            "max_coherence": 0.016052575753984326,
+            "frequency_hz": 126.0625
+          },
+          "target": {
+            "max_coherence": 0.023705526542029353,
+            "frequency_hz": 146.1875
+          },
+          "upper": {
+            "max_coherence": 0.026905653708078528,
+            "frequency_hz": 177.375
+          },
+          "H1": {
+            "local_peak_hz": 147.6875,
+            "local_peak_psd_over_nearby_median": 0.9657855368734888,
+            "coherence_at_local_peak": 0.0032625661518122296,
+            "target_max_psd_hz": 147.3125,
+            "target_max_psd_over_target_median": 1.174483454937953,
+            "target_median_psd_over_control_median": 1.0208943101746877
+          },
+          "L1": {
+            "local_peak_hz": 147.8125,
+            "local_peak_psd_over_nearby_median": 1.6946346162795838,
+            "coherence_at_local_peak": 0.004413006142222584,
+            "target_max_psd_hz": 147.8125,
+            "target_max_psd_over_target_median": 1.7393788852025862,
+            "target_median_psd_over_control_median": 0.9739802985910869
+          },
+          "nearest_147_8": {
+            "frequency_hz": 147.8125,
+            "coherence": 0.004413006142222584,
+            "H1_asd": 7.590078115607788e-24,
+            "L1_asd": 1.0979957571346667e-23
+          }
+        }
+      },
+      "resampling": {
+        "H1": {
+          "relative_complex_spectral_rms_difference": 0.006675012590192635,
+          "complex_correlation_abs": 0.9999992249452898,
+          "max_relative_mean_psd_diff": 0.01627558677689378
+        },
+        "L1": {
+          "relative_complex_spectral_rms_difference": 0.0060089483754061515,
+          "complex_correlation_abs": 0.9999993193450858,
+          "max_relative_mean_psd_diff": 0.016273543774521948
+        }
+      }
+    },
+    {
+      "window_s": 32,
+      "resolution_hz": 0.03125,
+      "segments": 126,
+      "seconds_analyzed": 4032,
+      "rates": {
+        "4096": {
+          "lower": {
+            "max_coherence": 0.06951783520911274,
+            "frequency_hz": 127.125
+          },
+          "target": {
+            "max_coherence": 0.033513238420757985,
+            "frequency_hz": 153.625
+          },
+          "upper": {
+            "max_coherence": 0.046477372450289614,
+            "frequency_hz": 157.09375
+          },
+          "H1": {
+            "local_peak_hz": 147.8125,
+            "local_peak_psd_over_nearby_median": 1.0750622755207229,
+            "coherence_at_local_peak": 0.01455674244586539,
+            "target_max_psd_hz": 149.5,
+            "target_max_psd_over_target_median": 1.2862042739633415,
+            "target_median_psd_over_control_median": 0.9942344913222095
+          },
+          "L1": {
+            "local_peak_hz": 147.8125,
+            "local_peak_psd_over_nearby_median": 2.02477156993289,
+            "coherence_at_local_peak": 0.01455674244586539,
+            "target_max_psd_hz": 147.8125,
+            "target_max_psd_over_target_median": 2.088725150743504,
+            "target_median_psd_over_control_median": 0.9628782836900671
+          },
+          "nearest_147_8": {
+            "frequency_hz": 147.8125,
+            "coherence": 0.01455674244586539,
+            "H1_asd": 8.360237888932962e-24,
+            "L1_asd": 1.185826017041466e-23
+          }
+        },
+        "16384": {
+          "lower": {
+            "max_coherence": 0.06951775678750706,
+            "frequency_hz": 127.125
+          },
+          "target": {
+            "max_coherence": 0.033513208595156864,
+            "frequency_hz": 153.625
+          },
+          "upper": {
+            "max_coherence": 0.046477402110871494,
+            "frequency_hz": 157.09375
+          },
+          "H1": {
+            "local_peak_hz": 147.8125,
+            "local_peak_psd_over_nearby_median": 1.075083891129132,
+            "coherence_at_local_peak": 0.01455675443200088,
+            "target_max_psd_hz": 149.5,
+            "target_max_psd_over_target_median": 1.2864600838742695,
+            "target_median_psd_over_control_median": 0.993859648153716
+          },
+          "L1": {
+            "local_peak_hz": 147.8125,
+            "local_peak_psd_over_nearby_median": 2.0248205467473652,
+            "coherence_at_local_peak": 0.01455675443200088,
+            "target_max_psd_hz": 147.8125,
+            "target_max_psd_over_target_median": 2.0889749545100815,
+            "target_median_psd_over_control_median": 0.9637153717100616
+          },
+          "nearest_147_8": {
+            "frequency_hz": 147.8125,
+            "coherence": 0.01455675443200088,
+            "H1_asd": 8.416971910053539e-24,
+            "L1_asd": 1.1938736559356662e-23
+          }
+        }
+      },
+      "resampling": {
+        "H1": {
+          "relative_complex_spectral_rms_difference": 0.006603153096258899,
+          "complex_correlation_abs": 0.9999992563395741,
+          "max_relative_mean_psd_diff": 0.016275203096137836
+        },
+        "L1": {
+          "relative_complex_spectral_rms_difference": 0.006133801465423803,
+          "complex_correlation_abs": 0.9999992919449734,
+          "max_relative_mean_psd_diff": 0.016273782678555615
+        }
+      },
+      "randomization": {
+        "lower": {
+          "frequency_hz": 127.125,
+          "coherence": 0.06951783520911274,
+          "p_global_scan": 0.18476934342201612,
+          "remaining_bins": 800
+        },
+        "target": {
+          "frequency_hz": 153.625,
+          "coherence": 0.033513238420757985,
+          "p_global_scan": 1.0,
+          "remaining_bins": 321
+        },
+        "upper": {
+          "frequency_hz": 157.09375,
+          "coherence": 0.046477372450289614,
+          "p_global_scan": 0.9882841103246278,
+          "remaining_bins": 800
+        },
+        "partial_mask_target": {
+          "frequency_hz": 154.3125,
+          "coherence": 0.03019277314074567,
+          "p_global_scan": 1.0,
+          "remaining_bins": 273
+        }
+      },
+      "half_check": {
+        "first_half_best_target_hz": 151.125,
+        "first_half_coherence": 0.1127287505798113,
+        "second_half_same_bin_coherence": 0.0004749823265437821,
+        "line_first": 0.03898307348158813,
+        "line_second": 0.002932586010142596
+      },
+      "cat3_sensitivity": {
+        "segments": 29,
+        "peak_hz": 152.9375,
+        "max_target_coherence": 0.1645541401623176,
+        "line_coherence": 0.011379518399721893
+      }
+    },
+    {
+      "window_s": 256,
+      "resolution_hz": 0.00390625,
+      "segments": 15,
+      "seconds_analyzed": 3840,
+      "rates": {
+        "4096": {
+          "lower": {
+            "max_coherence": 0.4372697072648909,
+            "frequency_hz": 124.97265625
+          },
+          "target": {
+            "max_coherence": 0.476119408851075,
+            "frequency_hz": 147.203125
+          },
+          "upper": {
+            "max_coherence": 0.4540752802890796,
+            "frequency_hz": 173.28125
+          },
+          "H1": {
+            "local_peak_hz": 147.8203125,
+            "local_peak_psd_over_nearby_median": 1.6491221352731698,
+            "coherence_at_local_peak": 0.09730909593384213,
+            "target_max_psd_hz": 154.66015625,
+            "target_max_psd_over_target_median": 2.5183548556985182,
+            "target_median_psd_over_control_median": 1.001938129070583
+          },
+          "L1": {
+            "local_peak_hz": 147.80078125,
+            "local_peak_psd_over_nearby_median": 11.175544200242982,
+            "coherence_at_local_peak": 0.32311232817877744,
+            "target_max_psd_hz": 147.80078125,
+            "target_max_psd_over_target_median": 11.937555508105193,
+            "target_median_psd_over_control_median": 0.9630804733211158
+          },
+          "nearest_147_8": {
+            "frequency_hz": 147.80078125,
+            "coherence": 0.32311232817877744,
+            "H1_asd": 8.421251780433761e-24,
+            "L1_asd": 2.81981946485462e-23
+          }
+        },
+        "16384": {
+          "lower": {
+            "max_coherence": 0.4372696884264914,
+            "frequency_hz": 124.97265625
+          },
+          "target": {
+            "max_coherence": 0.47611946496763846,
+            "frequency_hz": 147.203125
+          },
+          "upper": {
+            "max_coherence": 0.4540752320427024,
+            "frequency_hz": 173.28125
+          },
+          "H1": {
+            "local_peak_hz": 147.8203125,
+            "local_peak_psd_over_nearby_median": 1.6491553116130993,
+            "coherence_at_local_peak": 0.09730909486156186,
+            "target_max_psd_hz": 154.66015625,
+            "target_max_psd_over_target_median": 2.5178291136409436,
+            "target_median_psd_over_control_median": 1.0020960509746175
+          },
+          "L1": {
+            "local_peak_hz": 147.80078125,
+            "local_peak_psd_over_nearby_median": 11.175792283753202,
+            "coherence_at_local_peak": 0.32311234224759416,
+            "target_max_psd_hz": 147.80078125,
+            "target_max_psd_over_target_median": 11.941106580674127,
+            "target_median_psd_over_control_median": 0.9628332397862007
+          },
+          "nearest_147_8": {
+            "frequency_hz": 147.80078125,
+            "coherence": 0.32311234224759416,
+            "H1_asd": 8.478405087799753e-24,
+            "L1_asd": 2.83895715015494e-23
+          }
+        }
+      },
+      "resampling": {
+        "H1": {
+          "relative_complex_spectral_rms_difference": 0.00647137282626075,
+          "complex_correlation_abs": 0.9999993368503769,
+          "max_relative_mean_psd_diff": 0.016274368214516555
+        },
+        "L1": {
+          "relative_complex_spectral_rms_difference": 0.006496805665854895,
+          "complex_correlation_abs": 0.9999993015378056,
+          "max_relative_mean_psd_diff": 0.016274294475307483
+        }
+      }
+    }
+  ],
+  "status": "HOLD_CW_INJECTION_ENV_UNASSESSED",
+  "independent_of_GW150914": true,
+  "independent_of_prior_GW151226_preflight": false,
+  "technology_claim": false,
+  "limitations": [
+    "same measurement at both sampling rates",
+    "partial catalogue only",
+    "conditional sign-flip p-values with 4096 draws",
+    "exploratory follow-up, not blinded",
+    "no natural-waveform subtraction or COVERT validation"
+  ]
+}
