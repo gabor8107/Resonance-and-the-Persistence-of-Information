@@ -1,0 +1,18 @@
+{
+  "channels": 721,
+  "train_samples": 125,
+  "test_samples": 50,
+  "control_samples": 200,
+  "train_rm": -531,
+  "train_ratio": 644.3761596679688,
+  "test": [
+    -531,
+    332.0417175292969
+  ],
+  "control": [
+    -47,
+    1.5568443536758423
+  ],
+  "grid_step": 4,
+  "seed": 20261202
+}

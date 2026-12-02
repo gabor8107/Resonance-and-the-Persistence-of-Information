@@ -1,0 +1,14 @@
+{
+  "n": 95,
+  "frequency_MHz": [
+    200.475,
+    230.555
+  ],
+  "training_n": 48,
+  "test_n": 47,
+  "reference_rm": -61.0,
+  "reference_ratio": 59.584821748965666,
+  "test_rm": -61.25,
+  "test_ratio": 60.77455710508805,
+  "baseline_pass": true
+}
