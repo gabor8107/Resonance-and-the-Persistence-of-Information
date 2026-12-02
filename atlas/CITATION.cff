@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this research candidate and the original data publications."
+title: "ATLAS: A Survey-Conditioned Framework for Structured Technosignature Searches"
+authors:
+  - name: "P. Gabor"
+version: 0.2.0
+date-released: 2026-11-28
+type: software

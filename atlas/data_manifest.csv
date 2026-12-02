@@ -1,0 +1,25 @@
+filename,bytes,sha256_local,source,audit_use
+2026-06-23_1256_B0329+54.ar.clfd.txt,6405822,eb35be5c592a5bb1a55f2e18bdb66e8519e2a9d43c520656ae2e7c977e3ae2d5,https://data.camras.nl/pulsars/,supporting/not independently analyzed
+2026-06-23_1256_B0329+54.dada-header.txt,4096,36534b1530550c7d22658a4e47085bce682bcf542c45dad50287f95a57362608,https://data.camras.nl/pulsars/,supporting/not independently analyzed
+2026-06-23_1256_B0329+54.npy.txt,12583040,861112e9be5c9f29174293aa92090dcda821282291b913e6d09b5be1c244cd68,https://data.camras.nl/pulsars/,analyzed
+2026-06-23_1256_B0329+54.sigmf-meta.txt,1411,1a78ca376d436456181b4213f23a213d4046a83ca99f029cea51e47a2f3ee464,https://data.camras.nl/pulsars/,supporting/not independently analyzed
+ASKAP_folded.zip,22341,3497fc9070ec6450f8d1d5ee70264634f660d20f159b7bf4598b686a3a888b53,https://doi.org/10.5281/zenodo.15228816,analyzed
+Chandra.zip,4740883,1177be18eba850f02c8b527c9c153a9fff4292868fb92b5bb32b874d471db02f,https://doi.org/10.5281/zenodo.15228816,analyzed
+GLEAM-X_Periodic_Transient-main.zip,219930025,8ee1dfd2b7b83eb7b1618051cdbf2aab788d3bb15b9ebef418916115d17d624e,https://github.com/nhurleywalker/GLEAM-X_Periodic_Transient,analyzed
+GPMTransient-main.zip,172227854,fb7c71283acb9c3a01351d64c09de68fdb7d44b4cb71ca965d37ca68668f5ef2,https://github.com/nhurleywalker/GPMTransient,analyzed
+timing.zip,9795,2f38debd28ffccd459f2787c26d8c8d62e7b997576e468504bef55cdf763d9b2,https://doi.org/10.5281/zenodo.15228816,supporting/not independently analyzed
+frb20200120e_b1_8us_burst_data-1.npy,1290959,f270bb423aabb47c71961acf14b9199c16ae083218126a2ebbc07bb63e58b0ab,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b2_8us_burst_data-1.npy,1290959,99cc0b8fbedb43d0a3f7c7ab0628d9afabc69a685fda90a7ad8883837995a61a,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b3_8us_burst_data-1.npy,1290959,97510883354c9dcf8e9db989579103fc260297065258c11f81efbfd3cc974cb7,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b4_1us_1302-1478mhz_burst_profile.npy,5356,4f1e58c1d8d17a02268eb650d732f3aa0fc6ac743593ab516c4af1c4e20edbd3,https://doi.org/10.5281/zenodo.13359005,supporting/not independently analyzed
+frb20200120e_b4_31.25ns_1398-1414mhz_burst_profile.npy,280356,d8928f58358431aa511b9a6beed65baf66037c93ceed1934e7a13aaf4416ab7d,https://doi.org/10.5281/zenodo.13359005,supporting/not independently analyzed
+frb20200120e_b4_8us_1254-1510mhz_burst_profile.npz,12614,085fb3c2f2e0dacfdedf7f2d7329ee903f20afd32f75a17b8fa1f0447f48e6d5,https://doi.org/10.5281/zenodo.13359005,supporting/not independently analyzed
+frb20200120e_b4_8us_burst_data-1.npy,1290959,54de0983957183e42da7db9b08bf6af9be1ed61d7e115085939ff22f9023077a,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b5_8us_burst_data.npy,329224,d542fea5942b33815e20ada69b9886eba02461a7c89c95ef5f13f68511d98370,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b6_64us_burst_data.npz,531698,4c978821dfe5f5b83ed1fb5d69474808a10bc347019c05a5a0790f8188ab3dcd,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b7_64us_burst_data.npz,531698,2daef31a3da8b9cbfc90372b49e675d0b0089019fb19874625704bfa579e3637,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b8_64us_burst_data.npz,531698,06dcf7da29fc75603d1b4d342224d860d33f6b52c0cfcc549e0e158c26c05b0e,https://doi.org/10.5281/zenodo.13359005,analyzed
+frb20200120e_b9_64us_burst_data.npz,531698,a9e6dec544609dddc492090d3448dd2bde5bd65b4972c1fa55b229e92da4b212,https://doi.org/10.5281/zenodo.13359005,analyzed
+gr4-packet-modem-intelsat37e-test.sigmf-data,4773064,dd15c23fd5d0c1fea1f593b3b5385e081401cfa55e9f2f958b3bfa4549932292,https://doi.org/10.5281/zenodo.13371136,analyzed
+gr4-packet-modem-intelsat37e-test.sigmf-meta,864,5127e2a0f6e41ef9553049d492860a3dbbb44eb790141ec83536d7570c8c323c,https://doi.org/10.5281/zenodo.13371136,analyzed
+guppi_59336_47650_6179661750_ProxCen_S_0001.0000.fil,395,ba0f2dd85f0b6fbaa742f335159409030699974ed2777d35e31c670f1c87ec2f,https://seti.berkeley.edu/opendata,excluded: header only

@@ -1,0 +1,8 @@
+source,period_s,priority,evidence_basis,interpretation,next_test,reference
+ASKAP J142431.2-612611,2147.27,high,literature only,unresolved engine; birefringent propagation model,independent epoch and polarization model residual,https://arxiv.org/abs/2603.07857
+GLEAM-X J162759.5-523504.3,1091.169,high,local archival time series,unresolved engine; natural models viable,held-out residual and model comparison,https://doi.org/10.1038/s41586-021-04272-x
+ASKAP J1832-0911,2656.241217,medium,local folded profiles and photon lists,radio/X-ray recurrence; compact binary hypothesis,independent epoch joint timing with exposure model,https://doi.org/10.1038/s41586-025-09077-w
+GPM J1839-10,1318.1957,control,local MeerKAT dynamic spectrum; literature,strong binary interpretation,confirm sideband predictions across independent sessions,https://arxiv.org/abs/2507.15352
+GPM J071507-114153,474,control,literature only,white dwarf and Sun-like companion,compare binary source predictions,https://doi.org/10.1038/s41550-026-03016-z
+BLC1,,rejected,literature only,terrestrial interference,negative attribution control,https://doi.org/10.1038/s41550-021-01508-8
+3I/ATLAS,,no credible detection,literature only,natural comet consistent with data,search-class-specific limits,https://doi.org/10.3847/1538-3881/ae6651
