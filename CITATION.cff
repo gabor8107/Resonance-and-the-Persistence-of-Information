@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite this exploratory research release."
-title: "Resonance and the Persistence of Information: An Exploratory Framework for Source Identity, Pattern Recognition and Information Loss in Oscillatory Systems"
+message: "Please cite this research release if you use it."
+title: "Resonance and the Persistence of Information: An Exploratory Framework for Source Identity, Pattern Recognition and Information Loss in Oscillatory Systems (ATLAS)"
 authors:
   - family-names: Gabor
     given-names: P.
-version: "0.5"
-date-released: 2026-11-24
+version: "0.6"
+date-released: 2026-12-02
+type: software

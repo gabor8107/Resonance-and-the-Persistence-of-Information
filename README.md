@@ -1,27 +1,36 @@
-# Resonance and the Persistence of Information
+# ATLAS v0.6 — final research consolidation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24509694.svg)](https://doi.org/10.5281/zenodo.24509694)
+**P. Gabor | 2 December 2026 | Public author-review edition**
 
-*An Exploratory Framework for Source Identity, Pattern Recognition and Information Loss in Oscillatory Systems*
+[Research paper](docs/ATLAS_Public_v0.6_Final_EN.pdf) · [Repository documentation](docs/ATLAS_Public_GitHub_v0.6_Documentation_EN.pdf)
 
-P. Gabor | Independent researcher, Hungary | Research release v0.5 | 24 November 2026
+ATLAS investigates what remains of source information after measurement and partial loss. This release consolidates the optical source-identity baseline, conditional catalogue reconstruction, radio and GW controls, and the final follow-up experiments. It distinguishes detecting a signal from recovering its structure and attributing its origin.
 
-Exploratory preprint, not peer reviewed. Previous method name: MRIT. No claim of new force, intelligence, universal resonance law or classifier superiority.
+The work does not establish a new physical law, a new astronomical class, extraterrestrial technology or faster-than-light propagation. The 90% fixed-threshold cross-instrument forecast failed. The revised method improved recovery on held-out windows from the same observation. This is an exploratory prototype, not a fully validated observatory.
 
-## Run
-```bash
-python -m pip install -r requirements.txt
-python src/public_qc.py
-python src/release_summary.py
-python -m unittest discover -s tests -v
-```
-Optional raw FITS inventory: `python src/verify_cutouts.py /path/to/original/cutout_zips`. The exact filenames and SHA-256 are in `data/cutout_manifest.csv`.
+## Start here
 
-## Evidence and boundaries
-- Historical QLP sector 75 QC: paired flux correlation and sampling-window discrepancy.
-- Five Kepler reference targets, 54 TESS sectors, 53 included, 332,028 input rows and 327,256 included cadences. Core aperture: absolute 37/53, R 15/53, R+T 15/53, combined 34/53. Alternative outer lower-quartile background: 39/53, 18/53, 18/53, 38/53.
-- Repeated sectors are not independent stars. Target labels are based on requested coordinates, not proven flux purity. All five requested positions agree with catalogue coordinates; see provenance.
-- Public scripts reproduce QC and reported ledger arithmetic. The private frozen classifier, calibration, distances, full historical records and communication protocol are **not** released. Public code cannot independently regenerate classifier predictions.
-- Raw Kepler/TESS inputs are not redistributed in this ZIP; see provenance. No general open-source license is granted without author approval.
+1. Read the current paper and repository guide in `docs/`.
+2. On a clean extraction run `python verify_manifest.py`.
+3. See `release/results_register.csv` for evidence status and public/restricted disclosure.
+4. Use the original module READMEs and the guide for reproduction. Some scripts overwrite outputs, so work on copies and supply explicit external data paths.
 
-Read the current PDF in `docs/`. This repository is prepared for upload; nothing has been uploaded.
+## Repository contents
+
+- `atlas/`: original radio audit and synthetic waveform direction benchmark.
+- `origin_reconstruction/`: conditional astronomical-reference decoder and archived outputs; the exact original catalogue inputs are external.
+- `gw151226/`: measured-strain audit and numerical outputs; raw strain files are external.
+- `resonance_v0.5/`: earlier public optical QC and outcome ledgers; not the withheld full classifier.
+- `followups/`: six selected standard-method studies, with original scripts and results. The remaining experimental code and full trial ledgers are retained in the restricted record; only aggregate results are disclosed here.
+- `history/`: a note on the superseded root documentation, retained in the restricted historical archive.
+- `release/`: evidence register and source/reproduction notes.
+
+The companion guide lists commands. Original data are not newly redistributed. Legacy NPY files with pickled objects should be loaded only when they are the trusted original files with matching expected hashes. Public release does not imply a public code license. See LICENSE_STATUS.md.
+
+## Scientific limits
+
+The catalogue and injection experiments use synthetic messages/targets. Multiple masks, offsets, surrogates and repeated backgrounds are not independent observations. FDIP is a limited operational hypothesis and REG an eligibility screen. The final real-signal search accepted no new class; the CHIME magnetar measurement was unavailable and is literature-only. The closing audit checked selected results and archive integrity, not a fresh execution of every historical experiment.
+
+## Citation and release
+
+P. Gabor, *Resonance and the Persistence of Information: An Exploratory Framework for Source Identity, Pattern Recognition and Information Loss in Oscillatory Systems (ATLAS)*, v0.6, 2 December 2026. **Current DOI pending.** The earlier v0.5 DOI is retained in the historical record and is not the DOI of this release. No external publication has been performed. Author approval of disclosure and rights is required.

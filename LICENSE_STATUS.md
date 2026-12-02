@@ -1,5 +1,3 @@
-# License / reuse notice
+# Licensing and redistribution status
 
-Code and original exposition: Copyright (c) 2026 P. Gabor. All rights reserved pending explicit license choice. No open-source license is currently granted. No restriction is asserted on underlying NASA/Konkoly data belonging to their providers. Public viewing is not exclusive intellectual-property protection.
-
-To permit unrestricted reproducibility by third parties, decide on a license deliberately before publishing (consult legal counsel if patent protection is contemplated).
+This proposed public archive is prepared for author review. No MIT, Apache, GPL, Creative Commons or other license is newly granted. Original ATLAS material requires author approval before public distribution and licensing. Third-party sources retain their original terms. No new raw observational datasets are included; historical derived optical data and source references are retained from the earlier public baseline. Verify applicable rights before uploading. The private classifier and restricted archives are excluded. This file is not a license grant.
